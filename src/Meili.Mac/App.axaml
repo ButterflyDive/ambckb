@@ -1,0 +1,18 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Meili.Mac.App"
+             RequestedThemeVariant="Default"
+             Name="EasySellPut">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries><ResourceInclude Source="avares://MeiliMac/DesignSystem/Tokens.axaml"/><ResourceInclude Source="avares://MeiliMac/DesignSystem/ThemeDefaults.axaml"/></ResourceDictionary.MergedDictionaries>
+
+        </ResourceDictionary>
+    </Application.Resources>
+    <!-- After the resources: the styles use StaticResource sizes defined above. -->
+    <Application.Styles>
+        <FluentTheme />
+        <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.xaml" />
+        <StyleInclude Source="avares://MeiliMac/Styles.axaml" /><StyleInclude Source="avares://MeiliMac/DesignSystem/Components.axaml"/>
+    </Application.Styles>
+</Application>
